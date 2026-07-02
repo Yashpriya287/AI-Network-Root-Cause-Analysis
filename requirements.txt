@@ -1,0 +1,11 @@
+streamlit
+langgraph
+langchain
+langchain-groq
+python-dotenv
+pandas
+numpy
+scikit-learn
+xgboost
+shap
+joblib
